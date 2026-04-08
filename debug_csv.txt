@@ -1,0 +1,259 @@
+Row 0:
+  Col 0: ﻿
+Row 1:
+  Col 1: Clasificación:
+  Col 2: Critico, Significativo o Indicativo
+  Col 9: ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Row 2:
+Row 3:
+  Col 1: FORM 045 REV 11
+  Col 2: LISTADO DE MEDIOS DE CONTROL Y CRONOGRAMA DE CALIBRACIÓN
+Row 4:
+  Col 1: CÓDIGO
+  Col 2: DESCRIPCIÓN 
+  Col 3: CLASIFICACIÓN
+  Col 4: APRECIACIÓN
+  Col 5: MARCA
+  Col 6: MAGNITUD
+  Col 7: UBICACIÓN
+  Col 8: FECHA DE CONTROL
+  Col 9: FECHA DE VENCIMIENTO
+  Col 10: Fecha Calibrado
+  Col 11: FRECUENCIA DE CALIBRACIÓN
+  Col 12: CALIBRACION
+  Col 13: ESTADO ACTUAL
+  Col 14: INFORME Nº
+  Col 15: FECHA DE ALTA
+  Col 16: TOLERANCIAS
+  Col 17: INFORMACIÓN ADICIONAL
+Row 5:
+  Col 1: Nº30 PL
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 13,000
+  Col 5: SIN MARCA
+  Col 6: Grs
+  Col 7: Laboratorio
+  Col 8: 01/07/2027
+  Col 9: 31/07/2027
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125341 
+  Col 15: 12/07/2002
+  Col 16: ± 0,02 g
+Row 6:
+  Col 1: Nº31 PL
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 26,008g
+  Col 5: SIN MARCA
+  Col 6: Grs
+  Col 7: Laboratorio
+  Col 8: 01/07/2027
+  Col 9: 31/07/2027
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125342 
+  Col 15: 12/07/2002
+  Col 16: ± 0,04 g
+Row 7:
+  Col 1: Nº32 PL01
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 1 kg
+  Col 5: DOLZ
+  Col 6: kg
+  Col 7: Laboratorio
+  Col 8: 01/07/2027
+  Col 9: 31/07/2027
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125343 
+  Col 15: 12/07/2002
+  Col 16: ± 0,5 g
+Row 8:
+  Col 1: Nº33 PL02
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 2 kg
+  Col 5: DOLZ
+  Col 6: kg
+  Col 7: Laboratorio
+  Col 8: 01/07/2027
+  Col 9: 31/07/2027
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125344 
+  Col 15: 12/07/2002
+  Col 16: ± 1 g
+Row 9:
+  Col 1: Nº34 PL03
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 5 kg
+  Col 5: DOLZ
+  Col 6: kg
+  Col 7: Laboratorio
+  Col 8: 01/07/2027
+  Col 9: 31/07/2027
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125344 
+  Col 15: 12/07/2002
+  Col 16: ± 2,5 g
+Row 10:
+  Col 1: Nº35 PL04
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 10 kg
+  Col 5: DOLZ
+  Col 6: kg
+  Col 7: Laboratorio
+  Col 8: 01/07/2026
+  Col 9: 31/07/2026
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125343 
+  Col 15: 12/07/2002
+  Col 16: ± 5 g
+Row 11:
+  Col 1: Nº36 PL
+  Col 2: PESA CALIBRADA
+  Col 3: Critico
+  Col 4: 200g
+  Col 5: OHAUS
+  Col 6: Grs
+  Col 7: Laboratorio
+  Col 8: 01/07/2027
+  Col 9: 31/07/2027
+  Col 10: 03/07/2023
+  Col 11: 4 años
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 125345 
+  Col 15: 12/07/2002
+  Col 16: ± 0,1 g
+Row 12:
+  Col 1: Nº51 BP
+  Col 2: BALANZA PRECISIÓN MODELO EL - 5 (5kg)
+  Col 3: Critico
+  Col 4: 0,001 kg
+  Col 5: Precisión
+  Col 6: Kg
+  Col 7: MCD
+  Col 8: 01/04/2026
+  Col 9: 30/04/2026
+  Col 10: 09/04/2025
+  Col 11: 1 año 
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 144571 
+  Col 15: 12/07/2002
+  Col 16: ± 0,025 kg
+Row 13:
+  Col 1: Nº52 BP
+  Col 2: BALANZA DIGITAL MODELO T31XW (150kg)
+  Col 3: Critico
+  Col 4: 0,05 kg
+  Col 5: OHAUS
+  Col 6: Kg
+  Col 7: MCD
+  Col 8: 01/04/2026
+  Col 9: 30/04/2026
+  Col 10: 09/04/2025
+  Col 11: 1 año
+  Col 12: Externa
+  Col 13: Calibrado/Aprobado
+  Col 14: 144572 
+  Col 15: 12/07/2002
+  Col 16: ± 0,05 kg
+Row 14:
+  Col 1: Nº89 MAL
+  Col 2: MATRAZ AFORADO X 50ml
+  Col 3: Significativo
+  Col 4: 50ml
+  Col 5: BLAU BRAND
+  Col 6: ml
+  Col 7: Laboratorio
+  Col 8: 14/09/2050
+  Col 9: 14/09/2050
+  Col 11: antes del primer uso
+  Col 12: Interna
+  Col 16: N/A
+Row 15:
+  Col 1: Nº90 MAL
+  Col 2: MATRAZ AFORADO X 50ml
+  Col 3: Significativo
+  Col 4: 50ml
+  Col 5: BLAU BRAND
+  Col 6: ml
+  Col 7: Laboratorio
+  Col 8: 14/09/2050
+  Col 9: 14/09/2050
+  Col 11: antes del primer uso
+  Col 12: Interna
+  Col 16: N/A
+Row 16:
+  Col 1: Nº91 MAL
+  Col 2: MATRAZ AFORADO X 100ml
+  Col 3: Significativo
+  Col 4: 100ml
+  Col 5: BLAU BRAND
+  Col 6: ml
+  Col 7: Laboratorio
+  Col 8: 14/09/2050
+  Col 9: 14/09/2050
+  Col 11: antes del primer uso
+  Col 12: Interna
+  Col 16: N/A
+Row 17:
+  Col 1: Nº92 MAL
+  Col 2: MATRAZ AFORADO X 100ml
+  Col 3: Significativo
+  Col 4: 100ml
+  Col 5: BLAU BRAND
+  Col 6: ml
+  Col 7: Laboratorio
+  Col 8: 14/09/2050
+  Col 9: 14/09/2050
+  Col 11: antes del primer uso
+  Col 12: Interna
+  Col 16: N/A
+Row 18:
+  Col 1: Nº93 MAL
+  Col 2: MATRAZ AFORADO X 1000ml
+  Col 3: Significativo
+  Col 4: 1000ml
+  Col 5: BLAU BRAND
+  Col 6: ml
+  Col 7: Laboratorio
+  Col 8: 14/09/2050
+  Col 9: 14/09/2050
+  Col 11: antes del primer uso
+  Col 12: Interna
+  Col 16: N/A
+Row 19:
+  Col 1: Nº94 MAL
+  Col 2: MATRAZ AFORADO X 1000ml
+  Col 3: Significativo
+  Col 4: 1000ml
+  Col 5: BLAU BRAND
+  Col 6: ml
+  Col 7: Laboratorio
+  Col 8: 14/09/2050
+  Col 9: 14/09/2050
+  Col 11: antes del primer uso
+  Col 12: Interna
+  Col 16: N/A

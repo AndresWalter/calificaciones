@@ -1,0 +1,2729 @@
+[
+  {
+    "id": 1,
+    "codigo": "Nº30 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 2,
+    "codigo": "Nº31 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 3,
+    "codigo": "Nº32 PL01",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 4,
+    "codigo": "Nº33 PL02",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 5,
+    "codigo": "Nº34 PL03",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 6,
+    "codigo": "Nº35 PL04",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 7,
+    "codigo": "Nº36 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 8,
+    "codigo": "Nº51 BP",
+    "descripcion": "BALANZA PRECISIÓN MODELO EL - 5 (5kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 9,
+    "codigo": "Nº52 BP",
+    "descripcion": "BALANZA DIGITAL MODELO T31XW (150kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 10,
+    "codigo": "Nº89 MAL",
+    "descripcion": "MATRAZ AFORADO X 50ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 11,
+    "codigo": "Nº90 MAL",
+    "descripcion": "MATRAZ AFORADO X 50ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 12,
+    "codigo": "Nº91 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 13,
+    "codigo": "Nº92 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 14,
+    "codigo": "Nº93 MAL",
+    "descripcion": "MATRAZ AFORADO X 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 15,
+    "codigo": "Nº94 MAL",
+    "descripcion": "MATRAZ AFORADO X 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 16,
+    "codigo": "Nº199 PRL",
+    "descripcion": "PROBETA X 250ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 17,
+    "codigo": "Nº200 PRL",
+    "descripcion": "PROBETA X 250ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 18,
+    "codigo": "Nº238 PGL",
+    "descripcion": "PIPETA GRADUADA X 1ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 19,
+    "codigo": "Nº239 PGL",
+    "descripcion": "PIPETA GRADUADA X 1ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 20,
+    "codigo": "Nº243 PGL",
+    "descripcion": "PIPETA GRADUADA X 5ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 21,
+    "codigo": "Nº244 PGL",
+    "descripcion": "PIPETA GRADUADA X 5ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 22,
+    "codigo": "Nº248 PGL",
+    "descripcion": "PIPETA GRADUADA X 10ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 23,
+    "codigo": "Nº249 PGL",
+    "descripcion": "PIPETA GRADUADA X 10ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 24,
+    "codigo": "Nº250 PGL",
+    "descripcion": "PIPETA GRADUADA X 2ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 25,
+    "codigo": "Nº251 PGL",
+    "descripcion": "PIPETA GRADUADA X 2ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 26,
+    "codigo": "Nº253 PAL",
+    "descripcion": "PIPETA AFORADA X 25ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 27,
+    "codigo": "Nº274 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2028-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 28,
+    "codigo": "Nº275 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2028-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 29,
+    "codigo": "Nº276 BD",
+    "descripcion": "BALANZA PRECISIÓN MODELO EL - 5 (150kg)",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Depósito (Gomez)"
+  },
+  {
+    "id": 30,
+    "codigo": "Nº284 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 31,
+    "codigo": "Nº285 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 32,
+    "codigo": "Nº287 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 33,
+    "codigo": "Nº288 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 34,
+    "codigo": "Nº289 MAL",
+    "descripcion": "MATRAZ AFORADO X 250ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 35,
+    "codigo": "Nº290 MAL",
+    "descripcion": "MATRAZ AFORADO X 250ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 36,
+    "codigo": "Nº291 MAL",
+    "descripcion": "MATRAZ AFORADO X 500ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 37,
+    "codigo": "Nº292 MAL",
+    "descripcion": "MATRAZ AFORADO X 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 38,
+    "codigo": "Nº293 MAL",
+    "descripcion": "MATRAZ AFORADO X 500ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-14",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 39,
+    "codigo": "Nº317 TIP",
+    "descripcion": "TIMER DIGITAL",
+    "clasificacion": "Indicativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-12-18",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 40,
+    "codigo": "Nº331 TIP",
+    "descripcion": "TIMER DIGITAL",
+    "clasificacion": "Indicativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-12-18",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 41,
+    "codigo": "Nº332 TIP",
+    "descripcion": "TIMER DIGITAL",
+    "clasificacion": "Indicativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-12-18",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 42,
+    "codigo": "Nº356 PAP",
+    "descripcion": "PINZA AMPEROMÉTRICA",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-01-31",
+    "ubicacion": "Mantenimiento"
+  },
+  {
+    "id": 43,
+    "codigo": "Nº 386 MVP",
+    "descripcion": "MANOVACUÓMETRO DE -1 A 5 bar SERIE 03310",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Autoclave 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 44,
+    "codigo": "Nº 387 MVP",
+    "descripcion": "MANOVACUÓMETRO DE -1 A 5 bar SERIE 03710",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Autoclave 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 45,
+    "codigo": "Nº 395 TRDP",
+    "descripcion": "TERMOSTATO DIGITAL (PT-100)",
+    "clasificacion": "Critico",
+    "estado": "calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Estufa Nº1 - MCD"
+  },
+  {
+    "id": 46,
+    "codigo": "Nº 397 TRDP",
+    "descripcion": "TERMOSTATO DIGITAL (PT-100)",
+    "clasificacion": "Critico",
+    "estado": "calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Estufa Nº2 - MCD"
+  },
+  {
+    "id": 47,
+    "codigo": "Nº 422 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 48,
+    "codigo": "Nº 423 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2028-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 49,
+    "codigo": "Nº 424 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 50,
+    "codigo": "Nº 425 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 51,
+    "codigo": "Nº 426 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 52,
+    "codigo": "Nº 432 BL",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL MOD. SP 402-AR SCOUT PRO (400g)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 53,
+    "codigo": "Nº 436 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL MOD. AR 3130",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Producción (en Roboris)"
+  },
+  {
+    "id": 54,
+    "codigo": "Nº 441 PRL",
+    "descripcion": "PROBETA X 100 ml CON TAPÓN",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 55,
+    "codigo": "Nº 454 TIL",
+    "descripcion": "TIMER DIGITAL",
+    "clasificacion": "Indicativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-10-02",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 56,
+    "codigo": "Nº 457 MEO",
+    "descripcion": "MANÓMETRO DE 0 a 28 x 0,5 bar (P de trabajo)",
+    "clasificacion": "Indicativo",
+    "estado": "calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Equipo 48 Osmosis Inversa Laboratorio"
+  },
+  {
+    "id": 57,
+    "codigo": "Nº 458 MEO",
+    "descripcion": "MANÓMETRO DE 0 a 7 x 0,1 bar (P ingreso)",
+    "clasificacion": "Indicativo",
+    "estado": "calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Equipo 48 Osmosis Inversa Laboratorio"
+  },
+  {
+    "id": 58,
+    "codigo": "Nº 459 MEO",
+    "descripcion": "MANÓMETRO DE 0 a 7 x 0,1 bar (P salida)",
+    "clasificacion": "Indicativo",
+    "estado": "calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Equipo 48 Osmosis Inversa Laboratorio"
+  },
+  {
+    "id": 59,
+    "codigo": "Nº 472 ESL",
+    "descripcion": "CALIBRE ESPECÍMETRO ANALÓGICO",
+    "clasificacion": "Critico",
+    "estado": "calibrado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 60,
+    "codigo": "Nº 473 CADL",
+    "descripcion": "CALIBRE DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "calibrado",
+    "vencimiento": "2026-02-28",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 61,
+    "codigo": "Nº 487 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL modelo B25L6 (6kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 62,
+    "codigo": "Nº 502 TRDP",
+    "descripcion": "TERMOSTATO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "calibrado",
+    "vencimiento": "2026-10-30",
+    "ubicacion": "Produccion-Sala monodiscos"
+  },
+  {
+    "id": 63,
+    "codigo": "Nº 509 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL MODELO  Precision (0 a 200kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Producción Sala ELAB 3"
+  },
+  {
+    "id": 64,
+    "codigo": "Nº 524 PAL",
+    "descripcion": "PIPETA AFORADA x 1 ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-06-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 65,
+    "codigo": "Nº 525 PAL",
+    "descripcion": "PIPETA AFORADA x 1 ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-06-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 66,
+    "codigo": "Nº 528 MICRL",
+    "descripcion": "MICROPIPETA REGULABLE DE 5 a 50 x 0,5 µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-01-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 67,
+    "codigo": "Nº 531 MICLH",
+    "descripcion": "MICROPIPETA x 10 µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 68,
+    "codigo": "Nº 532 MICLH",
+    "descripcion": "MICROPIPETA x 20 µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 69,
+    "codigo": "Nº 533 MICLH",
+    "descripcion": "MICROPIPETA x 50 µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 70,
+    "codigo": "Nº 534 MICLH",
+    "descripcion": "MICROPIPETA x 100 µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 71,
+    "codigo": "Nº 535 MIL",
+    "descripcion": "MICRÓMETRO DIGITAL 25 x 0,001 mm",
+    "clasificacion": "Significativo",
+    "estado": "calibrado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 72,
+    "codigo": "Nº 544 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 6A00000017EF8321) (1)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-07-31",
+    "ubicacion": "Heladera 1 (Equipo 117) Laboratorio"
+  },
+  {
+    "id": 73,
+    "codigo": "Nº 555 AHL",
+    "descripcion": "ANALIZADOR DE HUMEDAD Modelo: MA150C - 000230V  (PESO)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 74,
+    "codigo": "Nº555 AHL",
+    "descripcion": "ANALIZADOR DE HUMEDAD Modelo: MA150C - 000230V (TEMPERATURA)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 75,
+    "codigo": "Nº 556 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 76,
+    "codigo": "Nº 561 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº BB0000002B34AD21) (4)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Frezeer Equipo 24 deposito J.C.Gomez"
+  },
+  {
+    "id": 77,
+    "codigo": "Nº 562 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 640000002B4E5121) (5)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer  - Producción"
+  },
+  {
+    "id": 78,
+    "codigo": "Nº 563 PHLBR",
+    "descripcion": "ELECTRODO BOMBA REGULADORA DE PH",
+    "clasificacion": "Indicativo",
+    "estado": "calibrado",
+    "vencimiento": "2026-01-30",
+    "ubicacion": "Cámara de efluentes"
+  },
+  {
+    "id": 79,
+    "codigo": "Nº 564 CL",
+    "descripcion": "CALIBRE ANALÓGICO",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 80,
+    "codigo": "Nº 565 BP",
+    "descripcion": "BALANZA PRECISIÓN MODELO B30C6 (EL - 5)  (6kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 81,
+    "codigo": "Nº 570 BUL",
+    "descripcion": "BURETA x 25 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 82,
+    "codigo": "Nº 571 BUL",
+    "descripcion": "BURETA x 25 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 83,
+    "codigo": "Nº 579 PRP",
+    "descripcion": "PROBETA x 100 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-11-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 84,
+    "codigo": "Nº 591 PRP",
+    "descripcion": "PROBETA x 500 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-11-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 85,
+    "codigo": "Nº 599 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 2A0000002C063521) (11)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer Nº4 - Laboratorio (Equipo 161) J.C Gomez"
+  },
+  {
+    "id": 86,
+    "codigo": "Nº 600 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº B70000002D2E7D21) (12)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer Nº1 - Laboratorio (Equipo 159) J.C Gomez"
+  },
+  {
+    "id": 87,
+    "codigo": "Nº 601 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 730000002C0DD521) (13)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Camara(equipo121) (1) anterior-Depo J.C Gomez"
+  },
+  {
+    "id": 88,
+    "codigo": "Nº 608 LT01",
+    "descripcion": "LAZO DE TEMPERATURA tipo PT100 0 a 250ºC (clase 1ºC)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 89,
+    "codigo": "Nº 609 LT02",
+    "descripcion": "LAZO DE TEMPERATURA SONDA MÓVIL tipo PT100 (0 a 250ºC) (clase 1ºC)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 90,
+    "codigo": "Nº 610 LP01",
+    "descripcion": "LAZO DE PRESIÓN CÁMARA INTERNA -1 a 3 bar",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 91,
+    "codigo": "Nº 611 LP02",
+    "descripcion": "LAZO DE PRESIÓN CÁMARA EXTERNA -1 a 5 bar",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 92,
+    "codigo": "Nº 614 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 010000002BE9E121) (17)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer Nº2 - Laboratorio (Equipo 156) J.C Gomez"
+  },
+  {
+    "id": 93,
+    "codigo": "Nº 615 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 1A0000002BF49F21) (18)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-12-31",
+    "ubicacion": "Heladera de Produccion Backup"
+  },
+  {
+    "id": 94,
+    "codigo": "Nº 616 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº C70000002CF1F221) (19)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-12-31",
+    "ubicacion": "Freezer (equipo 138) - Produccion"
+  },
+  {
+    "id": 95,
+    "codigo": "Nº 618 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº C30000002C192D21) (21)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-12-31",
+    "ubicacion": "Freezer (equipo 159) - Depósito J.C.Gomez"
+  },
+  {
+    "id": 96,
+    "codigo": "Nº 621 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 010000002BCAB721) (24)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-12-31",
+    "ubicacion": "Camara(equipo121) posterior-Depo J.C Gomez"
+  },
+  {
+    "id": 97,
+    "codigo": "Nº 624 PHL",
+    "descripcion": "PHMETRO DE MESADA CON ELECTRODO DE SUPERFICIE",
+    "clasificacion": "Critico",
+    "estado": "Sin Estado",
+    "vencimiento": "Según control",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 98,
+    "codigo": "Nº 626 CL",
+    "descripcion": "CALIBRE ANALÓGICO",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2028-04-30",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 99,
+    "codigo": "Nº 627 MEO",
+    "descripcion": "MANÓMETRO DE 0 a 7 x 0,2 bar (P carbón)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Equipo 48 Osmosis Inversa Laboratorio"
+  },
+  {
+    "id": 100,
+    "codigo": "Nº 635 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Sin Estado",
+    "vencimiento": "2025-05-31",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 101,
+    "codigo": "Nº 637 PRP",
+    "descripcion": "PROBETA x 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 102,
+    "codigo": "Nº 639 PRP",
+    "descripcion": "PROBETA DE PLASTICO x 250ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-12-30",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 103,
+    "codigo": "Nº 641 PRP",
+    "descripcion": "PROBETA DE PLASTICO x 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-12-30",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 104,
+    "codigo": "Nº 649 MICRH",
+    "descripcion": "MICROPIPETA AUTOMATICA 10 µL x 100  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2028-02-11",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 105,
+    "codigo": "Nº650 MICRH",
+    "descripcion": "MICROPIPETA AUTOMATICA 10 µL x 100  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2028-02-11",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 106,
+    "codigo": "Nº 658 BP",
+    "descripcion": "BALANZA ELECTRONICA DIGITAL MODELO EL-5 (3kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 107,
+    "codigo": "Nº 659 TRDP",
+    "descripcion": "TERMOSTATO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Coagulador - Producción"
+  },
+  {
+    "id": 108,
+    "codigo": "Nº 668 PRC",
+    "descripcion": "PROBETA x 100ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 109,
+    "codigo": "Nº 670 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 110,
+    "codigo": "Nº 671 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 111,
+    "codigo": "Nº 672 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 112,
+    "codigo": "Nº 673 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 113,
+    "codigo": "Nº674 PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 114,
+    "codigo": "Nº 675 PRC",
+    "descripcion": "PROBETA x 250 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 115,
+    "codigo": "Nº 681 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Equipo de backup",
+    "vencimiento": "2026-01-31",
+    "ubicacion": "Freezer de Geles refr (Gomez)"
+  },
+  {
+    "id": 116,
+    "codigo": "Nº 684 CADL",
+    "descripcion": "CALIBRE DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-27",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 117,
+    "codigo": "Nº 690 MPL",
+    "descripcion": "MICROPIPETA AUTOMATICA 10 µL x 100  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-03-27",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 118,
+    "codigo": "Nº 691 MPL",
+    "descripcion": "MICROPIPETA AUTOMATICA 100 µL x 1000  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-03-27",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 119,
+    "codigo": "Nº 692 BL",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL MOD. SP 602 SCOUT PRO",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 120,
+    "codigo": "Nº 693 MPL",
+    "descripcion": "MICROPIPETA AUTOMATICA 10 µL x 100  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2028-02-23",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 121,
+    "codigo": "Nº 695 DEN1LA",
+    "descripcion": "DENSITOMETRO",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "Según control",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 122,
+    "codigo": "Nº 696 DEN1BLA",
+    "descripcion": "DENSITOMETRO",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "Según control",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 123,
+    "codigo": "Nº700 PC",
+    "descripcion": "PROBETA x 100 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 124,
+    "codigo": "Nº702 PC",
+    "descripcion": "PROBETA x 100 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 125,
+    "codigo": "Nº703 PC",
+    "descripcion": "PROBETA x 100 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 126,
+    "codigo": "Nº704 PC",
+    "descripcion": "PROBETA x 10 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 127,
+    "codigo": "Nº705 PC",
+    "descripcion": "PROBETA x 50 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 128,
+    "codigo": "Nº 706 MP",
+    "descripcion": "Manometro de 0 a 3 Kg/cm2",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "envasadora de liquidos"
+  },
+  {
+    "id": 129,
+    "codigo": "Nº707 MAPA",
+    "descripcion": "Manometro patrón modelo DPG216 de 0 a 200 psi",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-03-30",
+    "ubicacion": "Aseg. de la calidad"
+  },
+  {
+    "id": 130,
+    "codigo": "Nº 712 THL",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 131,
+    "codigo": "Nº 713 THL",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL",
+    "clasificacion": "Indicativo",
+    "estado": "Equipo de backup",
+    "vencimiento": "2026-01-31",
+    "ubicacion": "Sala blanca 3"
+  },
+  {
+    "id": 132,
+    "codigo": "Nº 714 PC",
+    "descripcion": "PROBETA x 100 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 133,
+    "codigo": "Nº 716 PC",
+    "descripcion": "PROBETA x 1000 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 134,
+    "codigo": "Nº 719 PC",
+    "descripcion": "PROBETA x 1000 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 135,
+    "codigo": "Nº 727 MP",
+    "descripcion": "Manometro 0-100 Psi / 0-7Kg",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Reactor a vapor Nº123"
+  },
+  {
+    "id": 136,
+    "codigo": "Nº 728 MP",
+    "descripcion": "Manometro 0-16 bar / 0-250 Psi",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Reactor a vapor Nº123"
+  },
+  {
+    "id": 137,
+    "codigo": "Nº 729 TDP",
+    "descripcion": "Termostato digital con PT100 TC513",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Reactor a vapor Nº123"
+  },
+  {
+    "id": 138,
+    "codigo": "Nº 730 TACP",
+    "descripcion": "Tacometro digital giro agitador RC5100",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Reactor a vapor Nº123"
+  },
+  {
+    "id": 139,
+    "codigo": "Nº 740PL",
+    "descripcion": "PESA CALIBRADA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 140,
+    "codigo": "Nº 743 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL Patron",
+    "clasificacion": "Critico",
+    "estado": "Equipo Patron Calibrado",
+    "vencimiento": "2027-03-26",
+    "ubicacion": "Aseg. de la calidad"
+  },
+  {
+    "id": 141,
+    "codigo": "Nº 745 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "desde el 29/05/24 en lab bran",
+    "vencimiento": "2026-01-31",
+    "ubicacion": "Laboratorios Brandsen"
+  },
+  {
+    "id": 142,
+    "codigo": "Nº 748 LT",
+    "descripcion": "LAZO DE TEMPERATURA tipo PT100 TS 1",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Mediaprep (Equipo 125)"
+  },
+  {
+    "id": 143,
+    "codigo": "Nº 750 LP",
+    "descripcion": "LAZO DE PRESIÓN PS 2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Mediaprep (Equipo 125)"
+  },
+  {
+    "id": 144,
+    "codigo": "Nº 751 TDP",
+    "descripcion": "Timer digital",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Mediaprep (Equipo 125)"
+  },
+  {
+    "id": 145,
+    "codigo": "Nº 753TAL",
+    "descripcion": "Tacometro de centrifuga",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-09-30",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 146,
+    "codigo": "Nº 754 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº F70000004112B621) (32)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Camara(equipo121) precamara-Depo J.C Gomez"
+  },
+  {
+    "id": 147,
+    "codigo": "Nº 755 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 92000000411EC221) (33)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Backup (Equipo 121) Cam fria (2) Depo j.c Gomez"
+  },
+  {
+    "id": 148,
+    "codigo": "Nº 756 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 1C0000004115FC21) (34)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer Nº3 - (Equipo 24) J.C Gomez"
+  },
+  {
+    "id": 149,
+    "codigo": "Nº 758 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 21000000410DE321) (36)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer Nº3 - (Equipo 143) PB deposito"
+  },
+  {
+    "id": 150,
+    "codigo": "Nº 759 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 650000004128E121) (37)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Freezer (Equipo 156) - Depósito J.C.Gomez"
+  },
+  {
+    "id": 151,
+    "codigo": "Nº 772 LT",
+    "descripcion": "LAZO DE TEMPERATURA tipo PT100",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Coagulador - Producción"
+  },
+  {
+    "id": 152,
+    "codigo": "Nº 781 THL",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Sin Estado",
+    "vencimiento": "2026-01-30",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 153,
+    "codigo": "Nº 788 PC",
+    "descripcion": "PROBETA x 1000 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 154,
+    "codigo": "Nº 793 BUTT",
+    "descripcion": "TERMO BUTTON DE 0 a 125 x 0,1ºC (serie Nº 2A0000002F5EEF41) (49)",
+    "clasificacion": "Critico",
+    "estado": "Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 155,
+    "codigo": "Nº 796 PHP",
+    "descripcion": "PHMETRO DE MESADA CON ELECTRODO DE SUPERFICIE (Modelo HI 5522-02)",
+    "clasificacion": "Critico",
+    "estado": "Aprobado",
+    "vencimiento": "Según control",
+    "ubicacion": "Aseg. de la calidad"
+  },
+  {
+    "id": 156,
+    "codigo": "Nº 798 PC",
+    "descripcion": "Probeta x 500 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": "Producción - Elaboración"
+  },
+  {
+    "id": 157,
+    "codigo": "Nº 801 PHP",
+    "descripcion": "PHMETRO DE MESADA CON ELECTRODO DE SUPERFICIE (Modelo HI 5522-02)",
+    "clasificacion": "Critico",
+    "estado": "Aprobado",
+    "vencimiento": "Según control",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 158,
+    "codigo": "N° 805 MSB",
+    "descripcion": "Manómetro diferencial entre vestuario y exterior",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Sala Blanca 2"
+  },
+  {
+    "id": 159,
+    "codigo": "N° 806 MSB",
+    "descripcion": "Manómetro diferencial entre Sala de llenado y Vestuario",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Sala Blanca 2"
+  },
+  {
+    "id": 160,
+    "codigo": "N° 807 MSB",
+    "descripcion": "Manómetro diferencial entre Sala de llenado y Esclusa",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Sala Blanca 2"
+  },
+  {
+    "id": 161,
+    "codigo": "N° 808 MSB",
+    "descripcion": "Manómetro diferencial entre Esclusa y Exterrior",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Sala Blanca 2"
+  },
+  {
+    "id": 162,
+    "codigo": "N°809 MSB",
+    "descripcion": "Manómetro Diferencial de presión extracciones",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Sala Blanca 2"
+  },
+  {
+    "id": 163,
+    "codigo": "N° 810 MSB",
+    "descripcion": "Manómetro diferencial entre Vestuario y exterior",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Sala Blanca 1"
+  },
+  {
+    "id": 164,
+    "codigo": "N° 811 MSB",
+    "descripcion": "Manómetro diferencial entre Sala de llenado y Vestuario",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Sala Blanca 1"
+  },
+  {
+    "id": 165,
+    "codigo": "N° 817 PP",
+    "descripcion": "Presostato presión cámara interna",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 166,
+    "codigo": "N° 818 PP",
+    "descripcion": "Presostato presión cámara externa",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 167,
+    "codigo": "Nº 819 PP",
+    "descripcion": "Presostato presión de burlete puerta",
+    "clasificacion": "Critico",
+    "estado": "Calibrado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 168,
+    "codigo": "Nº 820 PC",
+    "descripcion": "PROBETA x 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-12-31",
+    "ubicacion": ""
+  },
+  {
+    "id": 169,
+    "codigo": "Nº 823 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Sin Estado",
+    "vencimiento": "-",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 170,
+    "codigo": "Nº 825 TIP",
+    "descripcion": "Termometro infrarojo",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Pruduccion"
+  },
+  {
+    "id": 171,
+    "codigo": "Nº 826 MPL",
+    "descripcion": "MICROPIPETA AUTOMATICA  1000  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 172,
+    "codigo": "Nº 832-BL",
+    "descripcion": "Balanza electronica digital modelo Q 10002",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 173,
+    "codigo": "Nº 834 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 1100000041363321) (58)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-12-31",
+    "ubicacion": "Freezer 159  (Gomez) es de Backup"
+  },
+  {
+    "id": 174,
+    "codigo": "Nº 835 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 3000000041660021) (52)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-12-31",
+    "ubicacion": "Freezer 24 (Gomez) es de Backup"
+  },
+  {
+    "id": 175,
+    "codigo": "Nº 838 TP",
+    "descripcion": "Termometro patron Modelo testo 735",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-02-28",
+    "ubicacion": "Aseg. de la calidad"
+  },
+  {
+    "id": 176,
+    "codigo": "Nº 841 PHP",
+    "descripcion": "PHMETRO DE MESADA CON ELECTRODO DE SUPERFICIE (Modelo HI 5522-02)",
+    "clasificacion": "Critico",
+    "estado": "Aprobado",
+    "vencimiento": "Según control",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 177,
+    "codigo": "Nº 844 BD",
+    "descripcion": "Balanza 300 Kg.",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-10-30",
+    "ubicacion": "Deposito"
+  },
+  {
+    "id": 178,
+    "codigo": "Nº 847 PC",
+    "descripcion": "Probeta x 250 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2050-11-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 179,
+    "codigo": "Nº 849 LT",
+    "descripcion": "LAZO DE TEMPERATURA tipo PT100 TS 1",
+    "clasificacion": "Critico",
+    "estado": "1",
+    "vencimiento": "2026-05-31",
+    "ubicacion": "Mediaprep (Equipo 136)"
+  },
+  {
+    "id": 180,
+    "codigo": "Nº 850 LP",
+    "descripcion": "LAZO DE PRESIÓN PS 2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-05-31",
+    "ubicacion": "Mediaprep (Equipo 136)"
+  },
+  {
+    "id": 181,
+    "codigo": "Nº 851 TDP",
+    "descripcion": "Timer digital",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-05-31",
+    "ubicacion": "Mediaprep (Equipo 136)"
+  },
+  {
+    "id": 182,
+    "codigo": "Nº 856 CADL",
+    "descripcion": "CALIBRE DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 183,
+    "codigo": "Nº 861 LT",
+    "descripcion": "Lazo de temperatura camara(S-01), tipo PT100",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 184,
+    "codigo": "Nº 862 LT",
+    "descripcion": "Lazo de temperatura descarga(S-02), tipo PT-100",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 185,
+    "codigo": "Nº 863 LP",
+    "descripcion": "Lazo de presión camara(S-04), modelo 060G5539",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 186,
+    "codigo": "Nº 864 LP",
+    "descripcion": "Lazo de presión pulmon de vapor(S-05), modelo 060G1123",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 187,
+    "codigo": "Nº 865 MV",
+    "descripcion": "Manovacuometro área de carga(I-01)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 188,
+    "codigo": "Nº 866 MV",
+    "descripcion": "Manovacuometro área de descarga(I-02)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 189,
+    "codigo": "Nº 867 MN",
+    "descripcion": "Manometro pulmón de vapor(I-04)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº139) Producción"
+  },
+  {
+    "id": 190,
+    "codigo": "Nº 868 TDP",
+    "descripcion": "Timer digital",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Maquina monodiscos (Equip.Nº134) Prod."
+  },
+  {
+    "id": 191,
+    "codigo": "Nº 869 LT",
+    "descripcion": "Lazo de temperatura, tipo PT100",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Maquina monodiscos (Equip.Nº134) Prod."
+  },
+  {
+    "id": 192,
+    "codigo": "Nº 873 BUTT",
+    "descripcion": "TERMO BUTTON DE 15 a 140 x 0,5ºC (serie Nº A40000006A5ECC41) (64)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 193,
+    "codigo": "Nº 874 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº 7E00000041549B21) (65)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 194,
+    "codigo": "Nº 875 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº D900000041873E21) (66)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Camara Fria (equipo 28) Depo PB"
+  },
+  {
+    "id": 195,
+    "codigo": "Nº 876 BUTT",
+    "descripcion": "TERMO BUTTON DE -40 a 85 x 0,5ºC (serie Nº F300000041397821) (67)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 196,
+    "codigo": "Nº 879 PC",
+    "descripcion": "PROBETA x 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 197,
+    "codigo": "Nº 878 PC",
+    "descripcion": "PROBETA x 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 198,
+    "codigo": "Nº 880 PC",
+    "descripcion": "PROBETA x 10ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 199,
+    "codigo": "Nº 887 PC",
+    "descripcion": "PROBETA x 25ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 200,
+    "codigo": "Nº 888 PC",
+    "descripcion": "PROBETA x 25ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 201,
+    "codigo": "Nº 889 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 202,
+    "codigo": "Nº 890 BUTT",
+    "descripcion": "TERMO BUTTON DE 15 a 140 x 0,5ºC (serie Nº FB0000006C655241) (68)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Estufa Laboratorio (Equipo 163)"
+  },
+  {
+    "id": 203,
+    "codigo": "Nº 894 BUTT",
+    "descripcion": "TERMO BUTTON DE 15 a 140 x 0,5ºC (serie Nº 440000006C65BB41) (70)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 204,
+    "codigo": "Nº 895 MEG",
+    "descripcion": "Megometro, medidor de resistencia de aislación modelo UT501A",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2025-07-31",
+    "ubicacion": "Asistencia Tecnica"
+  },
+  {
+    "id": 205,
+    "codigo": "Nº 896 TES",
+    "descripcion": "Tester digital modelo UT39A+/C+",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Asistencia Tecnica"
+  },
+  {
+    "id": 206,
+    "codigo": "Nº900 PL",
+    "descripcion": "PESA CALIBRADA CLASE E2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 207,
+    "codigo": "Nº901 PL",
+    "descripcion": "PESA CALIBRADA CLASE E2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 208,
+    "codigo": "Nº902 PL",
+    "descripcion": "PESA CALIBRADA CLASE E2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 209,
+    "codigo": "Nº903 PL",
+    "descripcion": "PESA CALIBRADA CLASE E2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 210,
+    "codigo": "Nº904 PL",
+    "descripcion": "PESA CALIBRADA CLASE E2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 211,
+    "codigo": "Nº 905 PRP",
+    "descripcion": "PROBETA x 10 ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-11-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 212,
+    "codigo": "Nº 906 PRP",
+    "descripcion": "PROBETA x 10 ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2050-11-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 213,
+    "codigo": "Nº907 PAP",
+    "descripcion": "PINZA AMPEROMÉTRICA",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-05-31",
+    "ubicacion": "Mantenimiento"
+  },
+  {
+    "id": 214,
+    "codigo": "Nº 911 LT",
+    "descripcion": "LAZO DE TEMPERATURA tipo PT100 TS 1",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "Mediaprep (Equipo 149)"
+  },
+  {
+    "id": 215,
+    "codigo": "Nº 912 LP",
+    "descripcion": "LAZO DE PRESIÓN PS 2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "Mediaprep (Equipo 149)"
+  },
+  {
+    "id": 216,
+    "codigo": "Nº 913 TDP",
+    "descripcion": "Timer digital",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "Mediaprep (Equipo 149)"
+  },
+  {
+    "id": 217,
+    "codigo": "Nº 914 CAUD",
+    "descripcion": "Caudalimetro tipo turbina",
+    "clasificacion": "Indicativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2030-01-30",
+    "ubicacion": "Equipo 48 Osmosis Inversa Laboratorio"
+  },
+  {
+    "id": 218,
+    "codigo": "Nº 915 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Sin Estado",
+    "vencimiento": "-",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 219,
+    "codigo": "Nº 916 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Estufa Nº 3 - Producción"
+  },
+  {
+    "id": 220,
+    "codigo": "Nº 917 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "Laboratorio Microbiologia"
+  },
+  {
+    "id": 221,
+    "codigo": "Nº 918 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-01-31",
+    "ubicacion": "Sala Elaboracion 1"
+  },
+  {
+    "id": 222,
+    "codigo": "Nº 919 TDP",
+    "descripcion": "TERMÓMETRO DIGITAL TIPO PC -50 a 150ºC (pincha carne)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 223,
+    "codigo": "Nº 921 MP",
+    "descripcion": "MANOMETRO DE LINEA EENº2 (Equipo 46) de 0 a 7 Kg",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Equipo 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 224,
+    "codigo": "Nº 922 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL hasta 200g",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-01-31",
+    "ubicacion": "Producción-Sala blanca 2"
+  },
+  {
+    "id": 225,
+    "codigo": "Nº 923 TD",
+    "descripcion": "TERMÓMETRO DIGITAL Modelo 30.1012",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-08-31",
+    "ubicacion": "Heladera producción (Equipo 160)"
+  },
+  {
+    "id": 226,
+    "codigo": "Nº 924 LT",
+    "descripcion": "INDICADOR Y SENSOR DE TEMPERATURA (PT100)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-02-28",
+    "ubicacion": "Autoclave (Equip,Nº54) Laboratorio"
+  },
+  {
+    "id": 227,
+    "codigo": "Nº 926 PC",
+    "descripcion": "PROBETA x 10 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 228,
+    "codigo": "Nº 927 PC",
+    "descripcion": "PROBETA x 25ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 229,
+    "codigo": "Nº 928 PC",
+    "descripcion": "PROBETA x 100 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 230,
+    "codigo": "Nº 931 PC",
+    "descripcion": "PROBETA x 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 231,
+    "codigo": "Nº 932 PC",
+    "descripcion": "PROBETA x 1000ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 232,
+    "codigo": "Nº 933 PC",
+    "descripcion": "Probeta x 500 ml",
+    "clasificacion": "Significativo",
+    "estado": "Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 233,
+    "codigo": "Nº 934 MP",
+    "descripcion": "MANOMETRO DE 0  A 3 Kg/cm2",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-02-28",
+    "ubicacion": "Autoclave (Equip,Nº54) Laboratorio"
+  },
+  {
+    "id": 234,
+    "codigo": "Nº 936 BUTT",
+    "descripcion": "TERMO BUTTON DE 15 a 140 x 0,5ºC (serie Nº 0100000077737241) (72)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-04-30",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 235,
+    "codigo": "Nº 937 VS",
+    "descripcion": "VALVULA DE SEGURIDAD Autoclave CC Lab",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "Autoclave (Equip,Nº54) Laboratorio"
+  },
+  {
+    "id": 236,
+    "codigo": "N° 938 MSB",
+    "descripcion": "Manómetro Diferencial pre vestuario y exterior",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Sala Blanca 3"
+  },
+  {
+    "id": 237,
+    "codigo": "N° 939 MSB",
+    "descripcion": "Manómetro diferencial entre vestuario y pre vestuario",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Sala Blanca 3"
+  },
+  {
+    "id": 238,
+    "codigo": "N° 940 MSB",
+    "descripcion": "Manómetro diferencial entre Sala de llenado y Vestuario",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Sala Blanca 3"
+  },
+  {
+    "id": 239,
+    "codigo": "N° 941 MSB",
+    "descripcion": "Manómetro diferencial entre Sala de llenado y Esclusa",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Sala Blanca 3"
+  },
+  {
+    "id": 240,
+    "codigo": "N° 942 MSB",
+    "descripcion": "Manómetro diferencial entre Esclusa y Exterior",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Sala Blanca 3"
+  },
+  {
+    "id": 241,
+    "codigo": "N° 943 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-75wb. Serie 32380181, sonda 7768",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Ultrafreezer (Equipo Nº35) Laboratorio"
+  },
+  {
+    "id": 242,
+    "codigo": "N° 944 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0659, sonda 7640",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Estufa Laboratorio (Equipo 165)"
+  },
+  {
+    "id": 243,
+    "codigo": "N° 944 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0659, sonda 7641",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Estufa Nº1 - Laboratorio (Equipo Nº 49)"
+  },
+  {
+    "id": 244,
+    "codigo": "N° 945 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0616, sonda 7636",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Estufa Nº6 -Laboratorio (Equipo Nº 102)"
+  },
+  {
+    "id": 245,
+    "codigo": "N° 945 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0616, sonda 7637",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Estufa Laboratorio (Equipo 164)"
+  },
+  {
+    "id": 246,
+    "codigo": "N° 946 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0656, sonda 7634",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Backup (para freezer)"
+  },
+  {
+    "id": 247,
+    "codigo": "N° 946 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0656, sonda 7635",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Freezer Nº1 - Laboratorio (Equipo 171)"
+  },
+  {
+    "id": 248,
+    "codigo": "N° 947 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0692, sonda 8108",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Estufa Nº4 - Laboratorio (Equipo Nº 52)"
+  },
+  {
+    "id": 249,
+    "codigo": "N° 947 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0692, sonda 8109",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Estufa Laboratorio (Equipo 163)"
+  },
+  {
+    "id": 250,
+    "codigo": "N° 948 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0693, sonda 8110",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Heladera 1 (Equipo 117) Laboratorio"
+  },
+  {
+    "id": 251,
+    "codigo": "N° 948 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0693, sonda 8111",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Temp ambiente sala de Osmosis"
+  },
+  {
+    "id": 252,
+    "codigo": "N° 949 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0695, sonda 8106",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Estufa Nº2 - Laboratorio (Equipo Nº 50)"
+  },
+  {
+    "id": 253,
+    "codigo": "N° 949 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0695, sonda 8107",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Estufa Laboratorio (Equipo 162)"
+  },
+  {
+    "id": 254,
+    "codigo": "N° 950 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0684, sonda 8114",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Estufa Nº40- Produccion  (N1)"
+  },
+  {
+    "id": 255,
+    "codigo": "N° 950 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0684, sonda 8115",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Estufa Nº41- Produccion"
+  },
+  {
+    "id": 256,
+    "codigo": "N° 951 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0687, sonda 8116",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Temp ambiente Dep. Los Patos"
+  },
+  {
+    "id": 257,
+    "codigo": "N° 951 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0687, sonda 8117",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Cámara Nº1 - Depósito (Equipo 28)"
+  },
+  {
+    "id": 258,
+    "codigo": "N° 952 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0694, sonda 8112",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Freezer Nº3 (Equipo 143)  - Depósito"
+  },
+  {
+    "id": 259,
+    "codigo": "N° 952 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0694, sonda 8113",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Temp ambiente Dep. Los Patos"
+  },
+  {
+    "id": 260,
+    "codigo": "N° 953 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71wb. Serie 32340ACE, sonda 1",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Frezeer (Equipo 159) deposito J.C.Gomez"
+  },
+  {
+    "id": 261,
+    "codigo": "N° 953 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71wb. Serie 32340ACE, sonda 2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-04-30",
+    "ubicacion": "Freezer (Equipo 156) - Depósito J.C.Gomez"
+  },
+  {
+    "id": 262,
+    "codigo": "N° 954 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0615, sonda 7638",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Camara(equipo121) anterior-Depo J.C Gomez"
+  },
+  {
+    "id": 263,
+    "codigo": "N° 954 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0615, sonda 7639",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Camara(equipo121) posterior-Depo J.C Gomez"
+  },
+  {
+    "id": 264,
+    "codigo": "N° 955 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0657, sonda 7643",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Frezeer 3 Equipo 24 deposito J.C.Gomez"
+  },
+  {
+    "id": 265,
+    "codigo": "N° 955 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A0657, sonda 7642",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Freezer (Equipo 161) - Depósito J.C.Gomez"
+  },
+  {
+    "id": 266,
+    "codigo": "N° 956 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A065A, sonda 7632",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Camara(equipo121) precamara-Depo J.C Gomez"
+  },
+  {
+    "id": 267,
+    "codigo": "N° 956 ST",
+    "descripcion": "Registrador de temp. Con sonda externa Modelo TR-71A, Serie 323A065A, sonda 7633",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Temp ambiente  Depósito J.C.Gomez"
+  },
+  {
+    "id": 268,
+    "codigo": "Nº957 CDL",
+    "descripcion": "CONDUCTIVÍMETRO DIGITAL - Serie CD",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Equipo 48 Osmosis Inversa Laboratorio"
+  },
+  {
+    "id": 269,
+    "codigo": "Nº 958 PC",
+    "descripcion": "Probeta x 500 ml",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 270,
+    "codigo": "Nº 959 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "Producción (sala blanca 2)"
+  },
+  {
+    "id": 271,
+    "codigo": "Nº 960 TDP",
+    "descripcion": "TERMÓMETRO DIGITAL TIPO PC -50 a 150ºC (Pincha carne)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 272,
+    "codigo": "Nº 961 TDP",
+    "descripcion": "TERMÓMETRO DIGITAL TIPO PC -50 a 150ºC (Pincha carne)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 273,
+    "codigo": "Nº 962 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2027-02-28",
+    "ubicacion": "Producción-Sala blanca 3"
+  },
+  {
+    "id": 274,
+    "codigo": "Nº 963 PP",
+    "descripcion": "Presostato presión cámara externa  CP -06  (Mazden-170)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 275,
+    "codigo": "Nº 964 PP",
+    "descripcion": "Presostato presión burlete puerta  CP - 01 (Mazden-170)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 276,
+    "codigo": "Nº 965 LT01",
+    "descripcion": "Lazo de temperatura camara(S-01), tipo PT100         (Mazden-170)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 277,
+    "codigo": "Nº 966 LT02",
+    "descripcion": "Lazo de temperatura descarga(S-02), tipo PT-100     (Mazden-170)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 278,
+    "codigo": "Nº 967 LP01",
+    "descripcion": "Lazo de presión camara(S-04), modelo 060G5539   (Mazden-170)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 279,
+    "codigo": "Nº 968 LP02",
+    "descripcion": "Lazo de presión pulmon de vapor(S-05), modelo 060G1123    (Mazden-170)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 280,
+    "codigo": "Nº 969 MVP",
+    "descripcion": "Manometro pulmón de vapor(I-04)  (Mazden-170)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 281,
+    "codigo": "Nº 970 MVP",
+    "descripcion": "Manovacuometro área de carga(I-01)  (Mazden-170)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-12-31",
+    "ubicacion": "Autoclave Mazden (Equip,Nº170) Producción"
+  },
+  {
+    "id": 282,
+    "codigo": "Nº 971 PC",
+    "descripcion": "PROBETA x 2000ml  class-B",
+    "clasificacion": "Significativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2999-01-01",
+    "ubicacion": "Produccion"
+  },
+  {
+    "id": 283,
+    "codigo": "Nº 972 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL modelo  HTC-1",
+    "clasificacion": "Indicativo",
+    "estado": "Sin Estado",
+    "vencimiento": "2026-03-31",
+    "ubicacion": "MCD"
+  },
+  {
+    "id": 284,
+    "codigo": "Nº 973 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL modelo  HTC-1",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Sala Blanca 3"
+  },
+  {
+    "id": 285,
+    "codigo": "Nº 974 THP",
+    "descripcion": "TERMOHIGRÓMETRO DIGITAL modelo  HTC-1",
+    "clasificacion": "Indicativo",
+    "estado": "Sin Estado",
+    "vencimiento": "-",
+    "ubicacion": "RESERVA"
+  },
+  {
+    "id": 286,
+    "codigo": "Nº 975 TD",
+    "descripcion": "TERMOMETRO DIGITAL  TFA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Freezer - Produccion"
+  },
+  {
+    "id": 287,
+    "codigo": "Nº 976 TD",
+    "descripcion": "TERMOMETRO DIGITAL  TFA",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Laboratorios Brandsen"
+  },
+  {
+    "id": 288,
+    "codigo": "Nº 978 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-05-31",
+    "ubicacion": "Producción-Sala blanca 1"
+  },
+  {
+    "id": 289,
+    "codigo": "Nº 979 MVP",
+    "descripcion": "MANOVACUÓMETRO DE -1 A 5 bar SERIE 03310",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Autoclave 46 esterilizador Nº2 Producción"
+  },
+  {
+    "id": 290,
+    "codigo": "Nº 981 PC",
+    "descripcion": "PROBETA x 100 ml plastica",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 291,
+    "codigo": "Nº 982 PC",
+    "descripcion": "PROBETA x 100 ml vidrio",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 292,
+    "codigo": "Nº 983 PC",
+    "descripcion": "PROBETA x 25ml",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2999-01-30",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 293,
+    "codigo": "Nº 984 BP",
+    "descripcion": "BALANZA DIGITAL ME - 410  (360gr)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Producción (roboris)"
+  },
+  {
+    "id": 294,
+    "codigo": "Nº 985 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-09-30",
+    "ubicacion": "Producción-Sala blanca"
+  },
+  {
+    "id": 295,
+    "codigo": "Nº 986 RG",
+    "descripcion": "Rotador Giratorio para placas",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 296,
+    "codigo": "Nº 987 PC",
+    "descripcion": "PROBETA x 100 ml vidrio",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2999-01-31",
+    "ubicacion": "Producción"
+  },
+  {
+    "id": 297,
+    "codigo": "Nº 988 VS",
+    "descripcion": "VALVULA DE SEGURIDAD Autoclave CC Lab",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "-",
+    "ubicacion": "Autoclave (Equip,Nº54)  BACKUP"
+  },
+  {
+    "id": 298,
+    "codigo": "Nº 989 LT",
+    "descripcion": "LAZO DE TEMPERATURA tipo PT100 TS 1",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Mediaprep (Equipo 176)"
+  },
+  {
+    "id": 299,
+    "codigo": "Nº 990 LP",
+    "descripcion": "LAZO DE PRESIÓN PS 2",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Mediaprep (Equipo 176)"
+  },
+  {
+    "id": 300,
+    "codigo": "Nº 991 TDP",
+    "descripcion": "Timer digital",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-07-31",
+    "ubicacion": "Mediaprep (Equipo 176)"
+  },
+  {
+    "id": 301,
+    "codigo": "Nº 992 MV",
+    "descripcion": "Manovacuometro  (uso interno)",
+    "clasificacion": "Indicativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-06-30",
+    "ubicacion": "Aseguramiento (Validaciones)"
+  },
+  {
+    "id": 302,
+    "codigo": "Nº 993 MPL",
+    "descripcion": "MICROPIPETA AUTOMATICA 20 µL x 200  µL",
+    "clasificacion": "Significativo",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-10-31",
+    "ubicacion": "Laboratorio"
+  },
+  {
+    "id": 303,
+    "codigo": "Nº 994 BP",
+    "descripcion": "BALANZA ELECTRÓNICA DIGITAL-Ranger 3000 (3 kg)",
+    "clasificacion": "Critico",
+    "estado": "Calibrado/Aprobado",
+    "vencimiento": "2026-11-30",
+    "ubicacion": "Pruduccion MCD"
+  }
+]
